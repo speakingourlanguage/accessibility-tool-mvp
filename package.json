@@ -1,0 +1,25 @@
+{
+  "name": "accessibility-tool-mvp",
+  "version": "1.0.0",
+  "description": "AI-powered web accessibility transformation tool MVP",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/runner.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0-rc.3",
+    "node-fetch": "2.6.7"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/speakingourlanguage/accessibility-tool-mvp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
